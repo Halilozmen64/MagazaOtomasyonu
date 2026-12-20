@@ -1,0 +1,28 @@
+# Visual Studio / IDE
+.vs/
+.idea/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# .NET build outputs (at every folder depth)
+**/bin/
+**/obj/
+**/Debug/
+**/Release/
+
+# Test and temporary output
+TestResults/
+*.log
+*.tmp
+
+# NuGet packages
+packages/
+*.nupkg
+
+# Operating system files
+Thumbs.db
+.DS_Store
+Desktop.ini
