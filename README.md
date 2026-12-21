@@ -213,3 +213,10 @@ MagazaOtomasyonu/
 ### Raporlar
 ![Raporlar](docs/screenshots/raporlar.png)
 
+---
+
+## 🧪 Test Dokümantasyonu
+
+Projenin test senaryoları ve test süreçleri hakkında ayrıntılı bilgiye aşağıdaki dosyadan ulaşabilirsiniz.
+
+[TESTLER.md - Test Dokümantasyonu](docs/TESTLER.md)
