@@ -191,4 +191,25 @@ MagazaOtomasyonu/
 * SQL scriptleri yukarıdaki sırayla çalıştırılmalıdır.
 * Örnek veriler isteğe bağlıdır; gerçek kullanım öncesinde kendi verilerinizi ekleyebilirsiniz.
 * Proje Windows masaüstü uygulamasıdır; doğrudan macOS veya Linux üzerinde çalıştırılması hedeflenmemiştir.
+---
+
+## 🖼️ Uygulama Ekran Görüntüleri
+
+### Ana Ekran
+![Ana Ekran](docs/screenshots/ana-ekran.png)
+
+### Ürünler
+![Ürünler](docs/screenshots/urunler.png)
+
+### Müşteriler
+![Müşteriler](docs/screenshots/musteriler.png)
+
+### Kategoriler
+![Kategoriler](docs/screenshots/kategoriler.png)
+
+### Satışlar
+![Satışlar](docs/screenshots/satislar.png)
+
+### Raporlar
+![Raporlar](docs/screenshots/raporlar.png)
 
